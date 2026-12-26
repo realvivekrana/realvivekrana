@@ -4,7 +4,7 @@
 
 <br/>
 
-# 👋 Hi, I'm Vive Rana
+# 👋 Hi, I'm Vive Kumar Rana
 
 ### 🚀 MERN Stack Developer | Full Stack Developer | React.js | Node.js
 
